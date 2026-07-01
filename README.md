@@ -2,7 +2,7 @@
 
 A modern calculator built using HTML, CSS and JavaScript.
 
-## Features
+## 🚀 Features
 - Addition
 - Subtraction
 - Multiplication
@@ -13,10 +13,17 @@ A modern calculator built using HTML, CSS and JavaScript.
 - Keyboard Support (Enter Key)
 - Responsive Design
 
-## Technologies Used
+## 🛠 Technologies Used
 - HTML5
 - CSS3
 - JavaScript
 
-## Author
+## 📷 Screenshot
+![Calculator](calculator.png)
+
+## 🌐 Live Demo 
+
+ https://mili-26.github.io/CodeAlpha_ModernCalculator/
+
+## 👩‍💻  Author
 Mili Kashyap
